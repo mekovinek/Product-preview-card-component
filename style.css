@@ -1,0 +1,130 @@
+body{
+    margin: 0;
+    background-color: hsl(30, 38%, 92%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: Montserrat;
+}
+
+main{
+    display: flex;
+    flex-direction: row;
+    width: 700px;
+}
+
+#image{
+    width: 50%;
+    
+}
+
+#image img{
+    width: 100%;
+    border-radius: 15px 0 0 15px;
+}
+
+#description{
+    width: calc(50% - 60px);
+    padding: 30px;
+    background-color: white;
+    border-radius: 0 15px 15px 0;
+    max-height: 465px !important;
+}
+
+h2{
+    letter-spacing: 4px;
+    color: hsl(228, 12%, 48%);
+    height: calc(7% - (0.07 * 60px));
+}
+
+h1{
+    height: calc(20% - (0.07 * 60px));
+    font-family: Franues;
+    font-weight: 700;
+    font-size: 2.3em;
+}
+
+button{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    color: white;
+    background-color: hsl(158, 36%, 37%);
+    border: none;
+    border-radius: 7px;
+    min-height: calc(15% - (0.07 * 60px));
+    padding: 15px;
+    transition: background-color 0.2s;
+}
+
+button p{
+    font-weight: 700;
+    font-size: 1.35em;
+}
+
+button img{
+    height: 25px;
+    margin-right: 5%;
+}
+
+main p{
+    height: calc(18% - (0.07 * 60px));
+    margin: 0;
+}
+
+#price{
+    margin: 12% 0 12% 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+    align-items: center;
+    font-family: Franues;
+
+}
+
+#price p:nth-child(1){
+    font-size: 2.5em;
+    color: hsl(158, 36%, 37%);
+    font-weight: 700;
+}
+
+#price p:nth-child(2){
+    color: hsl(228, 12%, 48%);
+    margin-left: 8%;
+    text-decoration: line-through;
+}
+
+#image img:nth-child(2){
+    border-radius: 15px 15px 0 0;
+    display: none;
+}
+
+button:hover{
+    background-color: hsl(158, 42%, 18%);
+}
+
+/* < 750px */
+
+@media screen and (max-width : 750px) {
+    #image img:nth-child(1){
+        display: none;
+    }
+
+    #image img:nth-child(2){
+        display: block;
+        width: 350px;
+    }
+
+    #description{
+        border-radius: 0 0 15px 15px;
+        width: calc(100% - 60px);
+    }
+
+    main{
+        flex-direction: column;
+        width: 350px;
+    }
+}
